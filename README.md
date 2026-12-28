@@ -13,5 +13,4 @@ Academic projects implementing autonomous **BDI (Belief-Desire-Intention)** agen
 
 ## 🛠️ Tech Stack
 `AgentSpeak (.asl)` · `Python` · `PYGOMAS` · `BDI Architecture` · `JSON`
-```[cite: 18]
 
