@@ -15,9 +15,3 @@ Academic projects implementing autonomous **BDI (Belief-Desire-Intention)** agen
 `AgentSpeak (.asl)` · `Python` · `PYGOMAS` · `BDI Architecture` · `JSON`
 ```[cite: 18]
 
----
-
-Cuando actualices también la tarjeta de tu perfil principal (`didi24003/README.md`), puedes cambiar el texto genérico de **Intelligent Agents** por:
-> `Multi-agent systems and BDI agent coordination using AgentSpeak (.asl) and Python (PYGOMAS).`[cite: 18]
-
-Cuando quieras seguimos con el ZIP o archivos de **SAR**, **PER**, **TOP** o **CMC**.
